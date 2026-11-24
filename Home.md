@@ -1,0 +1,1 @@
+4D Clinical Reasoning Analysis (4D-CRA) framework is for constructing reviewable representations of EHR-based information review and verbalized clinical reasoning and to explore the perceived usefulness of these representations for reflection, formative feedback, and case-based teaching.
